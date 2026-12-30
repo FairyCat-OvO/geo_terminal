@@ -98,4 +98,4 @@ sudo chmod +x /source/rootfs/app/geo_terminal
 
 ---
 
-by 第九小组成员
+by 第九小组成员!
